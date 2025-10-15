@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: bibliotecaAPI2Round
+  datasource:
+    url: jdbc:postgresql://localhost:5432/library
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update   # cria/atualiza tabelas automaticamente
+    show-sql: true       # mostra os SQLs no console
+    properties:
+      hibernate.format_sql: true
